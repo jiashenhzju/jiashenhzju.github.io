@@ -14,8 +14,8 @@
   </script>
 
   <title>Jiashen Hua (华佳燊) — Homepage</title>
-  <meta name="description" content="Jiashen Hua (华佳燊): Senior Algorithm Expert at Alibaba Token Foundry. Research on multimodal foundation models, representation, visual reasoning, agentic vision, and generation. M.S. &amp; B.S. from Zhejiang University. Publications at ICLR, CVPR, IJCAI, ACM MM." />
-  <meta name="keywords" content="Jiashen Hua, 华佳燊, multimodal foundation models, video foundation models, multimodal generation, MLLM, multimodal representation, multimodal reasoning, agentic vision, Alibaba, Token Foundry, Tongyi Lab, Zhejiang University, ICLR, CVPR, IJCAI, ACM MM" />
+  <meta name="description" content="Jiashen Hua (华佳燊): Senior Algorithm Expert at Alibaba Token Foundry. Research on multimodal foundation models, representation, visual reasoning, agentic vision, and video generation (Tongyi-Embedding-Vision, VC-STaR, VC-Tooler). M.S. &amp; B.E. from Zhejiang University. Publications at ICLR, CVPR, IJCAI, ACM MM." />
+  <meta name="keywords" content="Jiashen Hua, 华佳燊, multimodal foundation models, video foundation models, Tongyi-Embedding-Vision, VC-STaR, VC-Tooler, multimodal generation, MLLM, multimodal representation, multimodal reasoning, agentic vision, Alibaba, Token Foundry, Tongyi Lab, DAMO Academy, Zhejiang University, 阿里巴巴, 通义实验室, 达摩院, 浙江大学, ICLR, CVPR, IJCAI, ACM MM" />
   <meta name="author" content="Jiashen Hua (华佳燊)" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://jiashenhzju.github.io/" />
@@ -37,9 +37,14 @@
   <meta name="twitter:description" content="Senior Algorithm Expert at Alibaba Token Foundry. Research on multimodal foundation models, representation, visual reasoning, agentic vision, and generation." />
   <meta name="twitter:image" content="https://jiashenhzju.github.io/assets/avatar.jpg" />
 
-  <link rel="stylesheet" href="profile.css?v=20261101" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <script src="profile.js" defer></script>
+  <!-- Typography: Source Sans 3 (mature scholarly humanist sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" />
+
+  <link rel="stylesheet" href="profile.css?v=20261208-19" />
+  <link rel="icon" href="assets/favicon.svg?v=20261208-2" type="image/svg+xml" />
+  <script src="profile.js?v=20261208-19" defer></script>
 
   <!-- Structured data: Person (helps Google Knowledge Graph & rich results) -->
   <script type="application/ld+json">
@@ -71,175 +76,249 @@
     "email": "mailto:jiashenhzju@gmail.com",
     "sameAs": [
       "https://scholar.google.com/citations?user=M9R2tDYAAAAJ&hl=en",
-      "https://github.com/jiashenhzju",
-      "https://x.com/BuldajsZ"
+      "https://github.com/jiashenhzju"
     ]
   }
   </script>
 </head>
-<body>
+<body class="page-home">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header" role="banner">
     <div class="site-header-inner">
       <nav class="site-nav" aria-label="Primary">
         <ul class="site-nav-list">
-          <li class="site-nav-item"><a class="site-nav-link is-active" href="index.html" aria-current="page">about</a></li>
-          <li class="site-nav-item"><a class="site-nav-link" href="publications.html">publications</a></li>
+          <li><a class="site-nav-link is-active" href="#about">About</a></li>
+          <li><a class="site-nav-link" href="#news">News</a></li>
+          <li><a class="site-nav-link" href="#featured-projects">Projects</a></li>
+          <li><a class="site-nav-link" href="#selected-publications">Publications</a></li>
+          <li class="site-nav-secondary"><a class="site-nav-link" href="#experience">Experience</a></li>
+          <li class="site-nav-secondary"><a class="site-nav-link" href="#honors">Honors</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main class="main-container" id="main-content">
-    <!-- 顶部：大标题 + 简介段落 + 开源/联系，右侧头像 -->
-    <div class="top-section">
+    <!-- Classical academic hero: centered name, justified bio, centered links on left; generous circular portrait on right. -->
+    <section id="about" class="top-section" aria-labelledby="profile-name">
       <div class="profile-info">
-        <h1 class="name">Jiashen Hua <span class="name-cn" lang="zh-CN">(华佳燊)</span></h1>
+        <h1 class="name" id="profile-name">Jiashen Hua</h1>
         <div class="intro">
-          <p class="intro-email"><span class="intro-email-label">Email:</span> <a href="mailto:jiashen.hjs@alibaba-inc.com">jiashen.hjs@alibaba-inc.com</a> / <a href="mailto:jiashenhzju@gmail.com">jiashenhzju@gmail.com</a></p>
-          <p class="intro-role"><span>Senior Algorithm Expert | Tongyi Lab</span> <img class="tongyi-lab-icon" src="assets/tongyi-icon.png" alt="Qwen logo" /></p>
-          <p>I am a researcher working on <strong>multimodal foundation models</strong> at Alibaba Token Foundry, previously with Tongyi Lab and DAMO Academy. I received my M.S. (2019) and B.S. (2016) from Zhejiang University, working with <a href="https://person.zju.edu.cn/en/xiangzy" target="_blank" rel="noopener">Prof. Zhiyu Xiang</a> and <a href="https://mypage.zju.edu.cn/en/gongxj" target="_blank" rel="noopener">Assoc. Prof. Xiaojin Gong</a>.</p>
-          <p>My research focuses on <strong>multimodal foundation models and agents</strong>, spanning representation learning, understanding, generation, and interaction with the physical world.</p>
+          <p>My name is <em>Jiashen Hua</em> (Chinese: <span lang="zh-CN">华佳燊</span>). I am a Senior Algorithm Expert at Alibaba Token Foundry (previously Tongyi Lab and DAMO Academy). I obtained my M.S. and B.E. degrees from Zhejiang University, advised by <a href="https://mypage.zju.edu.cn/en/gongxj" target="_blank" rel="noopener">Assoc. Prof. Xiaojin Gong</a> in the Laboratory of Machine Vision and Navigation led by <a href="https://person.zju.edu.cn/en/xiangzy" target="_blank" rel="noopener">Prof. Zhiyu Xiang</a>.</p>
+          <p>My research focuses on <strong>multimodal foundation models and agents</strong>, spanning representation, visual reasoning, and generation. Previously, I led the R&amp;D of <strong>Tongyi&#8209;Embedding&#8209;Vision</strong>. I also contributed to the Wan series of video foundation models and published papers in conferences and journals including ICLR/CVPR/IJCAI/ACM MM/TMM/TCSVT.</p>
+          <p class="intro-intern">I am always looking for self-motivated interns — feel free to reach out via <a href="mailto:jiashen.hjs@alibaba-inc.com">email</a>.</p>
+        </div>
+        <div class="contact-links" aria-label="Links and email">
+          <a href="https://scholar.google.com/citations?user=M9R2tDYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/jiashenhzju" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:jiashen.hjs@alibaba-inc.com">jiashen.hjs@alibaba-inc.com</a>
+          <a href="mailto:jiashenhzju@gmail.com">jiashenhzju@gmail.com</a>
         </div>
       </div>
-      <div class="profile-avatar">
-        <div class="profile-pic-frame">
-          <img class="profile-pic" src="assets/avatar.jpg" alt="Jiashen Hua" width="1300" height="1526" fetchpriority="high" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-          <div class="profile-pic-placeholder" style="display:none;">👤</div>
-        </div>
-        <div class="contact-links-below-avatar">
-          <p class="contact-line contact-line-below-avatar"><a href="https://github.com/jiashenhzju" target="_blank" rel="noopener">GitHub</a> / <a href="https://scholar.google.com/citations?user=M9R2tDYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
-          <p class="contact-line contact-line-below-avatar"><button type="button" id="wechat-qr-trigger" aria-haspopup="dialog" aria-controls="wechat-qr-modal">WeChat</button> / <a href="https://www.xiaohongshu.com/user/profile/68a1a089000000001901729c" target="_blank" rel="noopener">Xiaohongshu</a> / <a href="https://x.com/BuldajsZ" target="_blank" rel="noopener">Twitter</a></p>
-        </div>
-      </div>
-    </div>
-    <p class="intro-recruiting top-recruiting-line"><strong>Internships.</strong> I am looking for self-motivated interns to work on these topics. Please contact me by <a href="mailto:jiashen.hjs@alibaba-inc.com">email</a>.</p>
 
-    <!-- News：标题 + 带日期的项目符号列表 -->
-    <div class="news-section">
-      <h2 class="news-heading">News</h2>
-      <div class="news-list">
-        <div class="news-item">
-          <span class="news-date">2026/02</span>
-          <span class="news-text">One paper accepted by <strong>CVPR 2026</strong>.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2026/01</span>
-          <span class="news-text">One paper accepted by <strong>ICLR 2026</strong> <span class="news-highlight">(oral, top 1.18%)</span>.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2025/09</span>
-          <span class="news-text"><strong>Tongyi-Embedding-Vision</strong> was released on Alibaba Cloud Model Studio.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2025/08</span>
-          <span class="news-text">One paper accepted by <strong>IEEE TMM</strong>.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2024/10</span>
-          <span class="news-text">One paper accepted by <strong>ACM MM 2024</strong>.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2022/03</span>
-          <span class="news-text">One paper accepted by <strong>CVPR 2022</strong>.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2021/12</span>
-          <span class="news-text">One paper accepted by <strong>CVPR 2021 RVSU Workshop</strong>.</span>
-        </div>
-        <div class="news-item">
-          <span class="news-date">2019/04</span>
-          <span class="news-text">Joined <strong>Alibaba Damo Academy</strong> as a Research Scientist.</span>
+      <div class="profile-aside">
+        <div class="profile-pic-frame">
+          <img class="profile-pic" src="assets/avatar.jpg?v=20261208-5" alt="Jiashen Hua" width="640" height="640" fetchpriority="high" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="profile-pic-placeholder" style="display:none;" aria-hidden="true">JH</div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section id="news" class="content-section news-section" aria-labelledby="news-heading">
+      <div class="section-heading"><h2 id="news-heading">News</h2></div>
+      <div class="section-content">
+        <div class="news-list">
+          <div class="news-item">
+            <span class="news-date">2026/03</span>
+            <span class="news-text"><strong>Tongyi-Embedding-Vision (0306)</strong> was released on Alibaba Cloud Model Studio.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026/03</span>
+            <span class="news-text">One paper accepted by <strong>IEEE TMM</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026/02</span>
+            <span class="news-text">One paper accepted by <strong>CVPR 2026</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2026/01</span>
+            <span class="news-text">One paper accepted by <strong>ICLR 2026</strong> <span class="news-highlight">(Oral, top 1.18%)</span>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2025/09</span>
+            <span class="news-text"><strong>Tongyi-Embedding-Vision</strong> was released on Alibaba Cloud Model Studio.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2025/02</span>
+            <span class="news-text">One paper accepted by <strong>IEEE TCSVT</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2024/07</span>
+            <span class="news-text">One paper accepted by <strong>ACM MM 2024</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2022/03</span>
+            <span class="news-text">One paper accepted by <strong>CVPR 2022</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2021/05</span>
+            <span class="news-text">Won <strong>1st place</strong> in the <strong>CVPR 2021 RVSU Challenge</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2019/06</span>
+            <span class="news-text">Won <strong>1st place</strong> in Track 1 of the <strong>CVPR 2019 LID Challenge</strong>.</span>
+          </div>
+          <div class="news-item">
+            <span class="news-date">2019/04</span>
+            <span class="news-text">Joined <strong>Alibaba DAMO Academy</strong> as a Research Scientist.</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Featured Projects -->
-    <h2>Featured Projects</h2>
-    <p class="pub-legend">(*Corresponding Author, †Project Lead)</p>
-    <ul class="pub-list">
-      <li class="publication-entry">
-        <img src="assets/iclr26/iclr26_img.png" alt="论文图" onerror="this.style.display='none'" />
-        <div class="pub-body">
-          <div class="pub-title">VC-STaR: Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs</div>
-          <div class="pub-authors">Zhiyu Pan, Yizheng Wu, <strong>Jiashen Hua*†</strong>, Junyi Feng, Shaotian Yan, Bing Deng, Zhiguo Cao and Jieping Ye.<br /><em>International Conference on Learning Representations (<strong>ICLR, <span style="color: red;">oral presentation, 223/18949</span></strong>)</em>, 2026</div>
-          <div class="pub-links"><a href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Paper</a><a href="https://github.com/zhiyupan42/VC-STaR" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><a href="https://huggingface.co/collections/5551z/vc-star" target="_blank" rel="noopener"><span class="link-emoji">🤗</span>Dataset<span class="pub-meta">61★</span></a></div>
-        </div>
-      </li>
-      <li class="publication-entry">
-        <img src="assets/vctooler/vctooler_img.jpg" alt="论文图" onerror="this.style.display='none'" />
-        <div class="pub-body">
-          <div class="pub-title">VC-Tooler: Learning Compositional and Adaptive Visual Tool Use</div>
-          <div class="pub-authors">Yizheng Wu, <strong>Jiashen Hua*</strong>, Bing Deng and Jieping Ye.<br /><em>Preprint (<strong>arXiv</strong>)</em>, 2026</div>
-          <div class="pub-links"><a href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Paper</a><a href="https://w1zheng.github.io/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Page</a><a href="https://github.com/W1zheng/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><a href="https://huggingface.co/collections/5551z/vc-tooler" target="_blank" rel="noopener"><span class="link-emoji">🤗</span>Dataset</a><a href="https://modelscope.cn/collections/W1zheng/VC-Tooler" target="_blank" rel="noopener"><img class="link-icon" src="assets/modelscope-icon.png" alt="" aria-hidden="true" />Dataset</a></div>
-        </div>
-      </li>
-      <li class="publication-entry">
-        <img src="assets/embedding-vision/embedding-vision.png" alt="论文图" onerror="this.style.display='none'" />
-        <div class="pub-body">
-          <div class="pub-title">Tongyi-Embedding-Vision: A Vision-Centric Multimodal Representation Model Family</div>
-          <div class="pub-authors">Junyi Feng, Ziheng Huang, <strong>Jiashen Hua†</strong>, Yizheng Wu and Jiawei Cao.<br /><em>I led the R&D for the Tongyi-Embedding-Vision project — SOTA across multimodal tasks (T2I, I2I, T2V, V2V, T2T, etc.), deployed at scale on Alibaba Cloud.</em></div>
-          <div class="pub-links"><a href="https://help.aliyun.com/zh/model-studio/embedding" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Page</a></div>
-        </div>
-      </li>
-      <li class="publication-entry">
-        <img src="assets/cvpr26/cvpr26_mieb.png" alt="论文图" onerror="this.style.display='none'" />
-        <div class="pub-body">
-          <div class="pub-title">MVEB: Illuminating Visual Identity in Universal Multimodal Embeddings</div>
-          <div class="pub-authors">Jiawei Cao, Junyi Feng, <strong>Jiashen Hua*†</strong>, Ziheng Huang, Bing Deng, Kaijie Wu, Chaochen Gu, Jieping Ye.<br /><em>The IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2026</div>
-<div class="pub-links"><a href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Paper</a><a href="https://chrisclear3.github.io/MVEB" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code</a><a href="https://huggingface.co/collections/HugC/mveb" target="_blank" rel="noopener"><span class="link-emoji">🤗</span>Model &amp; Dataset</a><a href="https://modelscope.cn/collections/Christin/MVEB" target="_blank" rel="noopener"><img class="link-icon" src="assets/modelscope-icon.png" alt="" aria-hidden="true" />Model &amp; Dataset</a></div>
-        </div>
-      </li>
-      <li class="publication-entry">
-        <img src="assets/cvpr22/cvpr22_img.png" alt="论文图" onerror="this.style.display='none'" />
-        <div class="pub-body">
-          <div class="pub-title">OREPA: Online convolutional re-parameterization</div>
-          <div class="pub-authors">Mu Hu, Junyi Feng, <strong>Jiashen Hua†</strong>, Baisheng Lai, Jianqiang Huang, Xiaojin Gong and Xian-Sheng Hua.<br /><em>The IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</em>, 2022</div>
-          <div class="pub-links"><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Paper<span class="pub-meta">180 citations</span></a><a href="https://github.com/JUGGHM/OREPA_CVPR2022" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Code<span class="pub-meta">184★</span></a></div>
-        </div>
-      </li>
-      <!-- <li class="publication-entry">
-        <img src="assets/ijcai18/ijcai18_img.png" alt="论文图" onerror="this.style.display='none'" />
-        <div class="pub-body">
-          <div class="pub-title">A normalized convolutional neural network for guided sparse depth upsampling</div>
-          <div class="pub-authors"><strong>Jiashen Hua</strong> and Xiaojing Gong.<br /><em>International Joint Conference on Artificial Intelligence (<strong>IJCAI</strong>)</em>, 2018</div>
-          <div class="pub-links"><a href="https://www.ijcai.org/Proceedings/2018/0316.pdf" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>Paper<span class="pub-meta">58 citations</span></a></div>
-        </div>
-      </li> -->
-    </ul>
+    <section class="content-section" id="featured-projects" aria-labelledby="featured-projects-heading">
+      <div class="section-heading">
+        <h2 id="featured-projects-heading">Featured Projects</h2>
+      </div>
+      <div class="section-content">
+        <ul class="pub-list">
+          <li class="publication-entry">
+            <a class="pub-thumb-link pub-thumb-bleed" href="https://help.aliyun.com/zh/model-studio/embedding" target="_blank" rel="noopener" aria-label="Tongyi-Embedding-Vision project page">
+              <img src="assets/embedding-vision/tongyi-embedding-cover.png" alt="Tongyi-Embedding-Vision overview" onerror="this.style.display='none'" />
+            </a>
+            <div class="pub-body">
+              <h3 class="pub-title project-title"><a href="https://help.aliyun.com/zh/model-studio/embedding" target="_blank" rel="noopener"><span class="project-name">Tongyi-Embedding-Vision</span>: A Vision-Centric Multimodal Representation Model Family</a></h3>
+              <div class="pub-authors">Junyi Feng, Ziheng Huang, Yizheng Wu, Jiawei Cao and <strong>Jiashen Hua†</strong>.</div>
+              <p class="project-description">Achieves state-of-the-art performance across multimodal retrieval tasks (T2I, I2I, T2V, V2V, T2T), deployed at scale on Alibaba Cloud Model Studio.</p>
+              <div class="pub-links">
+                <a href="https://help.aliyun.com/zh/model-studio/embedding" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#globe"></use></svg>Project Page</a>
+              </div>
+            </div>
+          </li>
+          <li class="publication-entry">
+            <a class="pub-thumb-link" href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener" aria-label="VC-STaR paper PDF">
+              <img src="assets/iclr26/iclr26_img.png" alt="VC-STaR visual reasoning framework" onerror="this.style.display='none'" />
+              <span class="thumb-badge thumb-badge-oral">ICLR 2026 · Oral</span>
+            </a>
+            <div class="pub-body">
+              <h3 class="pub-title project-title"><a href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener"><span class="project-name">VC-STaR</span>: Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs</a></h3>
+              <div class="pub-authors">Zhiyu Pan, Yizheng Wu, <strong>Jiashen Hua*†</strong>, Junyi Feng, Shaotian Yan, Bing Deng, Zhiguo Cao and Jieping Ye.</div>
+              <p class="project-subnote">ICLR 2026 · <span class="oral-em">Oral Presentation</span> (223 / 18,949 submissions, top 1.18%)</p>
+              <div class="pub-links">
+                <a href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+                <a href="https://github.com/zhiyupan42/VC-STaR" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+                <a href="https://huggingface.co/collections/5551z/vc-star" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#face"></use></svg>Hugging Face</a>
+              </div>
+            </div>
+          </li>
+          <li class="publication-entry">
+            <a class="pub-thumb-link" href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener" aria-label="VC-Tooler paper">
+              <img src="assets/vctooler/vctooler_img.jpg" alt="VC-Tooler compositional visual tool use framework" onerror="this.style.display='none'" />
+              <span class="thumb-badge thumb-badge-cloud">arXiv 2026</span>
+            </a>
+            <div class="pub-body">
+              <h3 class="pub-title project-title"><a href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener"><span class="project-name">VC-Tooler</span>: Learning Compositional and Adaptive Visual Tool Use</a></h3>
+              <div class="pub-authors">Yizheng Wu, <strong>Jiashen Hua*</strong>, Bing Deng and Jieping Ye.</div>
+              <p class="project-subnote">Preprint (arXiv), 2026</p>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+                <a href="https://w1zheng.github.io/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#globe"></use></svg>Page</a>
+                <a href="https://github.com/W1zheng/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+                <a href="https://huggingface.co/collections/5551z/vc-tooler" target="_blank" rel="noopener" aria-label="Hugging Face"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#face"></use></svg>Hugging Face</a>
+                <a href="https://modelscope.cn/collections/W1zheng/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#model"></use></svg>ModelScope</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-    <section aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Experience</h2>
+    <!-- Selected Publications -->
+    <section class="content-section" id="selected-publications" aria-labelledby="selected-publications-heading">
+      <div class="section-heading">
+        <h2 id="selected-publications-heading">Selected Publications</h2>
+        <a class="section-more" href="publications.html">All publications <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="section-content">
+        <ul class="pub-list pub-list-text">
+          <li class="publication-entry">
+            <div class="pub-body">
+              <div class="pub-heading">
+                <h3 class="pub-title"><a href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener">MVEB: Illuminating Visual Identity in Universal Multimodal Embeddings</a></h3>
+                <span class="pub-venue">CVPR 2026</span>
+              </div>
+              <div class="pub-authors">Jiawei Cao, Junyi Feng, <strong>Jiashen Hua*†</strong>, Ziheng Huang, Bing Deng, Kaijie Wu, Chaochen Gu and Jieping Ye.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+                <a href="https://chrisclear3.github.io/MVEB" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+                <a href="https://huggingface.co/collections/HugC/mveb" target="_blank" rel="noopener" aria-label="Hugging Face"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#face"></use></svg>Hugging Face</a>
+                <a href="https://modelscope.cn/collections/Christin/MVEB" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#model"></use></svg>ModelScope</a>
+              </div>
+            </div>
+          </li>
+          <li class="publication-entry">
+            <div class="pub-body">
+              <div class="pub-heading">
+                <h3 class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener">OREPA: Online Convolutional Re-Parameterization</a></h3>
+                <span class="pub-venue">CVPR 2022</span>
+              </div>
+              <div class="pub-authors">Mu Hu, Junyi Feng, <strong>Jiashen Hua†</strong>, Baisheng Lai, Jianqiang Huang, Xiaojin Gong and Xian-Sheng Hua.</div>
+              <div class="pub-links">
+                <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+                <a href="https://github.com/JUGGHM/OREPA_CVPR2022" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <p class="pub-legend">* Corresponding author &nbsp;·&nbsp; † Project lead</p>
+      </div>
+    </section>
+
+    <section id="experience" class="content-section" aria-labelledby="experience-heading">
+      <div class="section-heading"><h2 id="experience-heading">Experience</h2></div>
       <ol class="experience-timeline" aria-label="Experience, most recent first">
         <li>
-          <div class="experience-detail"><strong>Alibaba Token Foundry<span class="affiliation-cn" lang="zh-CN">（阿里巴巴-Token Foundry）</span></strong><span>Multimodal Foundation Models</span></div>
           <span class="experience-date">2026–present</span>
+          <div class="experience-detail"><strong>Alibaba Token Foundry</strong><span class="exp-sep" aria-hidden="true">·</span><span>Multimodal Foundation Models</span></div>
         </li>
         <li>
-          <div class="experience-detail"><strong>Alibaba Tongyi Lab<span class="affiliation-cn" lang="zh-CN">（阿里巴巴-通义实验室）</span></strong><span>Vision-Language Models &amp; Multimodal Representation</span></div>
           <span class="experience-date">2023–2026</span>
+          <div class="experience-detail"><strong>Alibaba Tongyi Lab</strong><span class="exp-sep" aria-hidden="true">·</span><span>Vision-Language Models &amp; Multimodal Representation</span></div>
         </li>
         <li>
-          <div class="experience-detail"><strong>Alibaba DAMO Academy<span class="affiliation-cn" lang="zh-CN">（阿里巴巴-达摩院）</span></strong><span>Real-world 2D/3D Visual Perception</span></div>
           <span class="experience-date">2019–2023</span>
+          <div class="experience-detail"><strong>Alibaba DAMO Academy</strong><span class="exp-sep" aria-hidden="true">·</span><span>Real-world 2D/3D Visual Perception</span></div>
         </li>
         <li>
-          <div class="experience-detail"><strong>Zhejiang University<span class="affiliation-cn" lang="zh-CN">（浙江大学）</span></strong><span>Computer Vision &amp; Autonomous Driving</span></div>
-          <span class="experience-date">2016 · 2019</span>
+          <span class="experience-date">2012–2019</span>
+          <div class="experience-detail"><strong>Zhejiang University</strong><span class="exp-sep" aria-hidden="true">·</span><span>Computer Vision &amp; Autonomous Driving</span></div>
         </li>
       </ol>
     </section>
 
-    <!-- Awards -->
-    <h2>Honors &amp; Awards</h2>
-    <ul>
-      <li>🏅 Future City Awards, <em>"Novel Perception and Simulation Platform Driven by Urban Digital Twins"</em>. 2023</li>
-      <li>🏆 Winner, CVPR 2021 <em>Robust Video Scene Understanding (RVSU) Challenge</em>. 2021</li>
-      <li>🏆 Winner, CVPR 2019 <em>The 1st Learning from Imperfect Data (LID) Challenge</em>. 2019</li>
-      <li>Outstanding Graduate Student, Zhejiang University. 2017</li>
-      <!-- <li>🏆 Top 6 Nationwide, "Overcoming Obstacles 2016" Unmanned Systems Challenge (Team "Qianjiang Tide", Zhejiang University). 2016</li> -->
-    </ul>
-    
+    <section id="honors" class="content-section" aria-labelledby="awards-heading">
+      <div class="section-heading"><h2 id="awards-heading">Honors &amp; Awards</h2></div>
+      <ul class="awards-list">
+        <li>
+          <span class="award-year">2023</span>
+          <div class="award-entry"><span class="award-title">Future City Awards</span><span class="exp-sep" aria-hidden="true">·</span><span class="award-detail">“Novel Perception and Simulation Platform Driven by Urban Digital Twins”</span></div>
+        </li>
+        <li>
+          <span class="award-year">2021</span>
+          <div class="award-entry"><span class="award-winner">Winner</span><span class="exp-sep" aria-hidden="true">·</span><span class="award-title">CVPR 2021</span> <span class="award-detail">Robust Video Scene Understanding (RVSU) Challenge</span></div>
+        </li>
+        <li>
+          <span class="award-year">2019</span>
+          <div class="award-entry"><span class="award-winner">Winner</span><span class="exp-sep" aria-hidden="true">·</span><span class="award-title">CVPR 2019</span> <span class="award-detail">The 1st Learning from Imperfect Data (LID) Challenge (Track 1)</span></div>
+        </li>
+        <li>
+          <span class="award-year">2017</span>
+          <div class="award-entry"><span class="award-title">Outstanding Graduate Student</span><span class="exp-sep" aria-hidden="true">·</span><span class="award-detail">Zhejiang University</span></div>
+        </li>
+      </ul>
+    </section>
+
     <!-- Pageviews Map (ECharts + Google Analytics): 世界访客地图 -->
     <div id="pageviews-map-section">
       <div class="visitor-stat-with-map">
@@ -251,146 +330,140 @@
       </div>
     </div>
 
-    <!-- 访客地图脚本：ECharts 世界地图 + 由 GitHub Action 从 Google Analytics 更新的本地 JSON -->
-    <div style="display:none;">
-      <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
-      <script defer src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
-      <script>
-        document.addEventListener('DOMContentLoaded', function () {
-          loadAnalyticsData();
-        });
-
-        function loadAnalyticsData() {
-          fetch('/assets/json/analytics.json?t=' + new Date().getTime())
-            .then(function (response) { return response.json(); })
-            .then(function (data) {
-              var count = data.totalPageViews || data.totalVisitors || 0;
-              if (count > 0) {
-                document.getElementById('ga-visitor-count').textContent = count.toLocaleString();
-                if (data.geoData && data.geoData.length > 0) {
-                  initWorldMap(data.geoData);
-                }
-              }
-            })
-            .catch(function (err) {
-              console.log('Analytics data not available yet:', err);
-            });
-        }
-
-        function initWorldMap(geoData) {
-          var mapContainer = document.getElementById('ga-world-map-mini') || document.getElementById('ga-world-map');
-          if (!mapContainer || typeof echarts === 'undefined') {
-            return;
-          }
-
-          var chart = echarts.init(mapContainer);
-
-          var visitData = geoData.map(function (item) {
-            return { name: item.country, value: item.visitors };
-          });
-
-          var scatterData = [];
-          geoData.forEach(function (item) {
-            var coords = getCountryCoords(item.country);
-            if (coords) {
-              scatterData.push({ name: item.country, value: coords.concat(item.visitors) });
-            }
-          });
-
-          var option = {
-            tooltip: {
-              trigger: 'item',
-              formatter: function (params) {
-                if (params.seriesType === 'effectScatter') {
-                  return params.name + ': ' + params.value[2] + ' visitors';
-                }
-                return params.name + ': ' + (params.value || 0) + ' visitors';
-              }
-            },
-            geo: {
-              map: 'world',
-              roam: false,
-              silent: true,
-              itemStyle: { areaColor: 'transparent', borderColor: 'transparent' },
-              emphasis: { disabled: true }
-            },
-            series: [
-              {
-                name: 'Visitors',
-                type: 'map',
-                map: 'world',
-                roam: false,
-                emphasis: {
-                  label: { show: true, color: '#333' },
-                  itemStyle: { areaColor: '#ffd700' }
-                },
-                itemStyle: { borderColor: '#fff', borderWidth: 0.5, areaColor: '#e0f3f8' },
-                data: visitData
-              },
-              {
-                name: 'Cities',
-                type: 'effectScatter',
-                coordinateSystem: 'geo',
-                symbolSize: function (val) { return Math.max(10, Math.min(25, val[2] / 1.5)); },
-                showEffectOn: 'render',
-                rippleEffect: { brushType: 'stroke', scale: 3 },
-                itemStyle: {
-                  color: '#ff6b6b',
-                  borderColor: '#fff',
-                  borderWidth: 2,
-                  shadowBlur: 10,
-                  shadowColor: 'rgba(255, 107, 107, 0.5)'
-                },
-                emphasis: { scale: 1.5, itemStyle: { color: '#ffd700' } },
-                data: scatterData
-              }
-            ]
-          };
-
-          chart.setOption(option);
-          window.addEventListener('resize', function () { chart.resize(); });
-        }
-
-        function getCountryCoords(country) {
-          var coords = {
-            'Singapore': [103.8198, 1.3521],
-            'Hong Kong': [114.1694, 22.3193],
-            'China': [104.1954, 35.8617],
-            'United States': [-95.7129, 37.0902],
-            'United Kingdom': [-3.4360, 55.3781],
-            'Japan': [138.2529, 36.2048],
-            'Germany': [10.4515, 51.1657],
-            'France': [2.2137, 46.2276],
-            'Australia': [133.7751, -25.2744],
-            'Canada': [-106.3468, 56.1304],
-            'India': [78.9629, 20.5937],
-            'South Korea': [127.7669, 35.9078],
-            'Netherlands': [5.2913, 52.1326],
-            'Switzerland': [8.2275, 46.8182],
-            'Sweden': [18.6435, 60.1282],
-            'Italy': [12.5674, 41.8719],
-            'Spain': [-3.7492, 40.4637],
-            'Brazil': [-51.9253, -14.2350],
-            'Russia': [105.3188, 61.5240]
-          };
-          return coords[country] || null;
-        }
-      </script>
-    </div>
-
     <!-- Footer -->
-    <div id="footer">
+    <footer id="footer">
       <div id="footer-text">
-        © 2026 Jiashen Hua. Content updated October 2026.
+        © 2026 Jiashen Hua · Updated December 2026
       </div>
-    </div>
+    </footer>
   </main>
 
-  <!-- Native dialog keeps keyboard focus and Escape dismissal. -->
-  <dialog id="wechat-qr-modal" class="wechat-qr-modal" aria-label="WeChat QR code">
-    <button type="button" class="wechat-qr-modal-close" aria-label="Close WeChat QR code" autofocus>×</button>
-    <img src="assets/wechat-qr.png" alt="WeChat QR code" width="220" height="220" />
-    <p class="wechat-qr-modal-caption">扫码添加微信</p>
-  </dialog>
+  <!-- 访客地图脚本：ECharts 世界地图 + 由 GitHub Action 从 Google Analytics 更新的本地 JSON -->
+  <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/echarts@4.9.0/map/js/world.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      loadAnalyticsData();
+    });
+
+    function loadAnalyticsData() {
+      fetch('/assets/json/analytics.json?t=' + new Date().getTime())
+        .then(function (response) { return response.json(); })
+        .then(function (data) {
+          var count = data.totalPageViews || data.totalVisitors || 0;
+          if (count > 0) {
+            document.getElementById('ga-visitor-count').textContent = count.toLocaleString();
+            if (data.geoData && data.geoData.length > 0) {
+              initWorldMap(data.geoData);
+            }
+          }
+        })
+        .catch(function (err) {
+          console.log('Analytics data not available yet:', err);
+        });
+    }
+
+    function initWorldMap(geoData) {
+      var mapContainer = document.getElementById('ga-world-map-mini') || document.getElementById('ga-world-map');
+      if (!mapContainer || typeof echarts === 'undefined') {
+        return;
+      }
+
+      var chart = echarts.init(mapContainer);
+
+      var visitData = geoData.map(function (item) {
+        return { name: item.country, value: item.visitors };
+      });
+
+      var scatterData = [];
+      geoData.forEach(function (item) {
+        var coords = getCountryCoords(item.country);
+        if (coords) {
+          scatterData.push({ name: item.country, value: coords.concat(item.visitors) });
+        }
+      });
+
+      var option = {
+        tooltip: {
+          trigger: 'item',
+          backgroundColor: 'rgba(27, 31, 36, 0.92)',
+          borderWidth: 0,
+          textStyle: { color: '#fff', fontSize: 12 },
+          formatter: function (params) {
+            if (params.seriesType === 'effectScatter') {
+              return params.name + ': ' + params.value[2] + ' visitors';
+            }
+            return params.name + ': ' + (params.value || 0) + ' visitors';
+          }
+        },
+        geo: {
+          map: 'world',
+          roam: false,
+          silent: true,
+          itemStyle: { areaColor: 'transparent', borderColor: 'transparent' },
+          emphasis: { disabled: true }
+        },
+        series: [
+          {
+            name: 'Visitors',
+            type: 'map',
+            map: 'world',
+            roam: false,
+            emphasis: {
+              label: { show: false },
+              itemStyle: { areaColor: '#c6d6ea' }
+            },
+            itemStyle: { borderColor: '#ffffff', borderWidth: 0.6, areaColor: '#eaecef' },
+            data: visitData
+          },
+          {
+            name: 'Cities',
+            type: 'effectScatter',
+            coordinateSystem: 'geo',
+            symbolSize: function (val) { return Math.max(5.5, Math.min(12, 4.5 + Math.sqrt(val[2]) * 1.2)); },
+            showEffectOn: 'render',
+            rippleEffect: { brushType: 'stroke', scale: 2.3 },
+            itemStyle: {
+              color: '#1c4e89',
+              borderColor: '#ffffff',
+              borderWidth: 1.5,
+              shadowBlur: 5,
+              shadowColor: 'rgba(28, 78, 137, 0.35)'
+            },
+            emphasis: { scale: 1.35, itemStyle: { color: '#a11f2c' } },
+            data: scatterData
+          }
+        ]
+      };
+
+      chart.setOption(option);
+      window.addEventListener('resize', function () { chart.resize(); });
+    }
+
+    function getCountryCoords(country) {
+      var coords = {
+        'Singapore': [103.8198, 1.3521],
+        'Hong Kong': [114.1694, 22.3193],
+        'China': [104.1954, 35.8617],
+        'United States': [-95.7129, 37.0902],
+        'United Kingdom': [-3.4360, 55.3781],
+        'Japan': [138.2529, 36.2048],
+        'Germany': [10.4515, 51.1657],
+        'France': [2.2137, 46.2276],
+        'Australia': [133.7751, -25.2744],
+        'Canada': [-106.3468, 56.1304],
+        'India': [78.9629, 20.5937],
+        'South Korea': [127.7669, 35.9078],
+        'Netherlands': [5.2913, 52.1326],
+        'Switzerland': [8.2275, 46.8182],
+        'Sweden': [18.6435, 60.1282],
+        'Italy': [12.5674, 41.8719],
+        'Spain': [-3.7492, 40.4637],
+        'Brazil': [-51.9253, -14.2350],
+        'Russia': [105.3188, 61.5240]
+      };
+      return coords[country] || null;
+    }
+  </script>
 </body>
 </html>

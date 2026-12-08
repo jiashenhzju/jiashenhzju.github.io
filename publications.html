@@ -35,219 +35,278 @@
   <meta name="twitter:description" content="Full list of publications by Jiashen Hua (华佳燊): multimodal foundation models, representation, reasoning and agentic vision." />
   <meta name="twitter:image" content="https://jiashenhzju.github.io/assets/avatar.jpg" />
 
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="profile.css?v=20261101" />
+  <!-- Typography: Source Sans 3 (mature scholarly humanist sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" />
+
+  <link rel="icon" href="assets/favicon.svg?v=20261208-2" type="image/svg+xml" />
+  <link rel="stylesheet" href="profile.css?v=20261208-19" />
 </head>
 <body class="page-publications">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site-header" role="banner">
     <div class="site-header-inner">
-      <a class="site-brand" href="index.html">Jiashen Hua (华佳燊)</a>
       <nav class="site-nav" aria-label="Primary">
         <ul class="site-nav-list">
-          <li class="site-nav-item"><a class="site-nav-link" href="index.html">about</a></li>
-          <li class="site-nav-item"><a class="site-nav-link is-active" href="publications.html" aria-current="page">publications</a></li>
+          <li class="site-nav-item"><a class="site-nav-link" href="index.html">About</a></li>
+          <li class="site-nav-item"><a class="site-nav-link" href="index.html#featured-projects">Projects</a></li>
+          <li class="site-nav-item"><a class="site-nav-link is-active" href="publications.html" aria-current="page">Publications</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main class="main-container" id="main-content">
-    <!-- 页面顶部说明 -->
-    <div class="pubs-intro">
-      For a complete list of my publications, please refer to my
-      <a href="https://scholar.google.com/citations?user=M9R2tDYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+    <div class="publications-header">
+      <div class="publications-header-top">
+        <h1 class="page-title">Publications</h1>
+        <nav class="pubs-year-nav" aria-label="Jump to year">
+          <a href="#year-2026">2026</a>
+          <a href="#year-2025">2025</a>
+          <a href="#year-2024">2024</a>
+          <a href="#year-2023">2023</a>
+          <a href="#year-2022">2022</a>
+          <a href="#year-2021">2021</a>
+          <a href="#year-2020">2020</a>
+          <a href="#year-2018">2018</a>
+        </nav>
+      </div>
+      <div class="pubs-intro">
+        <span>For a complete list of my publications, please refer to <a href="https://scholar.google.com/citations?user=M9R2tDYAAAAJ&hl=en" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#scholar"></use></svg>Google Scholar</a>.</span>
+        <span class="pubs-intro-legend">* Corresponding author &nbsp;·&nbsp; † Project lead</span>
+      </div>
     </div>
 
     <!-- 2026 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2026</div>
+    <section class="pubs-group" aria-labelledby="year-2026">
+      <h2 class="pubs-group-label" id="year-2026">2026</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/vctooler/vctooler_img.jpg" alt="VC-Tooler paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener" aria-label="VC-Tooler paper">
+            <img class="pub-thumb" src="assets/vctooler/vctooler_img.jpg" alt="VC-Tooler paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge thumb-badge-cloud">arXiv 2026</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">VC-Tooler: Learning Compositional and Adaptive Visual Tool Use</span>
-            <span class="pub-details">
-              Yizheng Wu, <span class="pub-me">Jiashen Hua*</span>, Bing Deng, Jieping Ye.<br />
-              Preprint (arXiv), 2026.<br />
-              <a href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a><a href="https://w1zheng.github.io/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>page</a><a href="https://github.com/W1zheng/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>code</a><a href="https://huggingface.co/collections/5551z/vc-tooler" target="_blank" rel="noopener"><span class="link-emoji">🤗</span>dataset</a><a href="https://modelscope.cn/collections/W1zheng/VC-Tooler" target="_blank" rel="noopener"><img class="link-icon" src="assets/modelscope-icon.png" alt="" aria-hidden="true" />dataset</a>
-            </span>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener">VC-Tooler: Learning Compositional and Adaptive Visual Tool Use</a></h3>
+            <div class="pub-authors">Yizheng Wu, <span class="pub-me">Jiashen Hua*</span>, Bing Deng, Jieping Ye.</div>
+            <div class="pub-venue-line">Preprint (arXiv), 2026.</div>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2608.02217" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+              <a href="https://w1zheng.github.io/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#globe"></use></svg>Page</a>
+              <a href="https://github.com/W1zheng/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+              <a href="https://huggingface.co/collections/5551z/vc-tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#face"></use></svg>Hugging Face</a>
+              <a href="https://modelscope.cn/collections/W1zheng/VC-Tooler" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#model"></use></svg>ModelScope</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/iclr26/iclr26_img.png" alt="ICLR 2026 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener" aria-label="Through the Lens of Contrast paper">
+            <img class="pub-thumb" src="assets/iclr26/iclr26_img.png" alt="ICLR 2026 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge thumb-badge-oral">ICLR 2026 · Oral</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs</span>
-            <span class="pub-details">
-              Zhiyu Pan, Yizheng Wu, <span class="pub-me">Jiashen Hua*†</span>, Junyi Feng, Shaotian Yan, Bing Deng, Zhiguo Cao, Jieping Ye<br />
-              International Conference on Learning Representations (ICLR), 2026. <span class="pub-note">Oral presentation (223 / 18949)</span><br />
-              <a href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a><a href="https://github.com/zhiyupan42/VC-STaR" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>code</a><a href="https://huggingface.co/collections/5551z/vc-star" target="_blank" rel="noopener"><span class="link-emoji">🤗</span>dataset</a>
-            </span>
+            <h3 class="pub-title"><a href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener">Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs</a></h3>
+            <div class="pub-authors">Zhiyu Pan, Yizheng Wu, <span class="pub-me">Jiashen Hua*†</span>, Junyi Feng, Shaotian Yan, Bing Deng, Zhiguo Cao, Jieping Ye.</div>
+            <div class="pub-venue-line">International Conference on Learning Representations (ICLR), 2026. <span class="pub-oral-note">(Oral, 223 / 18,949)</span></div>
+            <div class="pub-links">
+              <a href="https://openreview.net/pdf?id=ZymCPON45y" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+              <a href="https://github.com/zhiyupan42/VC-STaR" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+              <a href="https://huggingface.co/collections/5551z/vc-star" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#face"></use></svg>Hugging Face</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/cvpr26/cvpr26_mieb.png" alt="CVPR 2026 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener" aria-label="Illuminating Visual Identity in Universal Multimodal Embeddings paper">
+            <img class="pub-thumb" src="assets/cvpr26/cvpr26_mieb.png" alt="CVPR 2026 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">CVPR 2026</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">Illuminating Visual Identity in Universal Multimodal Embeddings</span>
-            <span class="pub-details">
-              Jiawei Cao, Junyi Feng, <span class="pub-me">Jiashen Hua*†</span>, Ziheng Huang, Bing Deng, Kaijie Wu, Chaochen Gu, Jieping Ye.<br />
-              Computer Vision and Pattern Recognition (CVPR), 2026.<br />
-              <a href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a><a href="https://chrisclear3.github.io/MVEB" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>code</a><a href="https://huggingface.co/collections/HugC/mveb" target="_blank" rel="noopener"><span class="link-emoji">🤗</span>model &amp; dataset</a><a href="https://modelscope.cn/collections/Christin/MVEB" target="_blank" rel="noopener"><img class="link-icon" src="assets/modelscope-icon.png" alt="" aria-hidden="true" />model &amp; dataset</a>
-            </span>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener">Illuminating Visual Identity in Universal Multimodal Embeddings</a></h3>
+            <div class="pub-authors">Jiawei Cao, Junyi Feng, <span class="pub-me">Jiashen Hua*†</span>, Ziheng Huang, Bing Deng, Kaijie Wu, Chaochen Gu, Jieping Ye.</div>
+            <div class="pub-venue-line">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026.</div>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2608.01794" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+              <a href="https://chrisclear3.github.io/MVEB" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+              <a href="https://huggingface.co/collections/HugC/mveb" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#face"></use></svg>Hugging Face</a>
+              <a href="https://modelscope.cn/collections/Christin/MVEB" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#model"></use></svg>ModelScope</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/tmm2026/tmm2026_img.png" alt="TMM 2026 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://arxiv.org/abs/2602.10549" target="_blank" rel="noopener" aria-label="Enhancing Weakly Supervised Multimodal Video Anomaly Detection through Text Guidance paper">
+            <img class="pub-thumb" src="assets/tmm2026/tmm2026_img.png" alt="TMM 2026 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">IEEE TMM</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">Enhancing Weakly Supervised Multimodal Video Anomaly Detection through Text Guidance</span>
-            <span class="pub-details">
-              Shengyang Sun, <span class="pub-me">Jiashen Hua</span>, Junyi Feng, Xiaojin Gong.<br />
-              IEEE Transactions on Multimedia (TMM), 2026.<br />
-              <a href="https://arxiv.org/abs/2602.10549" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2602.10549" target="_blank" rel="noopener">Enhancing Weakly Supervised Multimodal Video Anomaly Detection through Text Guidance</a></h3>
+            <div class="pub-authors">Shengyang Sun, <span class="pub-me">Jiashen Hua</span>, Junyi Feng, Xiaojin Gong.</div>
+            <div class="pub-venue-line">IEEE Transactions on Multimedia (TMM), 2026.</div>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2602.10549" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
-
+        </article>
       </div>
     </section>
 
     <!-- 2025 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2025</div>
+    <section class="pubs-group" aria-labelledby="year-2025">
+      <h2 class="pubs-group-label" id="year-2025">2025</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/tcsvt2025/tcsvt2025_img.png" alt="TCSVT 2025 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://ieeexplore.ieee.org/abstract/document/10908237" target="_blank" rel="noopener" aria-label="Delving into Instance Modeling for Weakly Supervised Video Anomaly Detection paper">
+            <img class="pub-thumb" src="assets/tcsvt2025/tcsvt2025_img.png" alt="TCSVT 2025 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">IEEE TCSVT</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">Delving into Instance Modeling for Weakly Supervised Video Anomaly Detection</span>
-            <span class="pub-details">
-              Shengyang Sun, <span class="pub-me">Jiashen Hua</span>, Junyi Feng, Dongxu Wei, Baisheng Lai, Xiaojin Gong.<br />
-              IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2025.<br />
-              <a href="https://ieeexplore.ieee.org/abstract/document/10908237" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10908237" target="_blank" rel="noopener">Delving into Instance Modeling for Weakly Supervised Video Anomaly Detection</a></h3>
+            <div class="pub-authors">Shengyang Sun, <span class="pub-me">Jiashen Hua</span>, Junyi Feng, Dongxu Wei, Baisheng Lai, Xiaojin Gong.</div>
+            <div class="pub-venue-line">IEEE Transactions on Circuits and Systems for Video Technology (TCSVT), 2025.</div>
+            <div class="pub-links">
+              <a href="https://ieeexplore.ieee.org/abstract/document/10908237" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
-
     </section>
 
     <!-- 2024 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2024</div>
+    <section class="pubs-group" aria-labelledby="year-2024">
+      <h2 class="pubs-group-label" id="year-2024">2024</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/mm2024/mm2024_img.png" alt="ACM MM 2024 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://openreview.net/forum?id=TAVtkpjS9P&amp;noteId=TAVtkpjS9P" target="_blank" rel="noopener" aria-label="TDSD paper">
+            <img class="pub-thumb" src="assets/mm2024/mm2024_img.png" alt="ACM MM 2024 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">ACM MM 2024</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">TDSD: Text-Driven Scene-Decoupled Weakly Supervised Video Anomaly Detection</span>
-            <span class="pub-details">
-              Shengyang Sun, <span class="pub-me">Jiashen Hua</span>, Junyi Feng, Dongxu Wei, Baisheng Lai, Xiaojin Gong.<br />
-              ACM International Conference on Multimedia (ACM MM), 2024.<br />
-              <a href="https://openreview.net/forum?id=TAVtkpjS9P&noteId=TAVtkpjS9P" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://openreview.net/forum?id=TAVtkpjS9P&amp;noteId=TAVtkpjS9P" target="_blank" rel="noopener">TDSD: Text-Driven Scene-Decoupled Weakly Supervised Video Anomaly Detection</a></h3>
+            <div class="pub-authors">Shengyang Sun, <span class="pub-me">Jiashen Hua</span>, Junyi Feng, Dongxu Wei, Baisheng Lai, Xiaojin Gong.</div>
+            <div class="pub-venue-line">ACM International Conference on Multimedia (ACM MM), 2024.</div>
+            <div class="pub-links">
+              <a href="https://openreview.net/forum?id=TAVtkpjS9P&amp;noteId=TAVtkpjS9P" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
     <!-- 2023 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2023</div>
+    <section class="pubs-group" aria-labelledby="year-2023">
+      <h2 class="pubs-group-label" id="year-2023">2023</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/apple_intel2023/apple_int2023_img.png" alt="Apple Intelligence 2023 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://link.springer.com/article/10.1007/s10489-022-03527-y" target="_blank" rel="noopener" aria-label="OAW-GAN paper">
+            <img class="pub-thumb" src="assets/apple_intel2023/apple_int2023_img.png" alt="Applied Intelligence 2023 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">Appl. Intell.</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">OAW-GAN: occlusion-aware warping GAN for unified human video synthesis</span>
-            <span class="pub-details">
-              Dongxu Wei, Kejie Huang, Liyuan Ma, <span class="pub-me">Jiashen Hua</span>, Baisheng Lai, Haibin Shen.<br />
-              Applied Intelligence, 2023.<br />
-              <a href="https://link.springer.com/article/10.1007/s10489-022-03527-y" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://link.springer.com/article/10.1007/s10489-022-03527-y" target="_blank" rel="noopener">OAW-GAN: Occlusion-Aware Warping GAN for Unified Human Video Synthesis</a></h3>
+            <div class="pub-authors">Dongxu Wei, Kejie Huang, Liyuan Ma, <span class="pub-me">Jiashen Hua</span>, Baisheng Lai, Haibin Shen.</div>
+            <div class="pub-venue-line">Applied Intelligence, 2023.</div>
+            <div class="pub-links">
+              <a href="https://link.springer.com/article/10.1007/s10489-022-03527-y" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
     <!-- 2022 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2022</div>
+    <section class="pubs-group" aria-labelledby="year-2022">
+      <h2 class="pubs-group-label" id="year-2022">2022</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/cvpr22/cvpr22_img.png" alt="CVPR 2022 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener" aria-label="Online Convolutional Re-Parameterization paper">
+            <img class="pub-thumb" src="assets/cvpr22/cvpr22_img.png" alt="CVPR 2022 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">CVPR 2022</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">Online Convolutional Re-Parameterization</span>
-            <span class="pub-details">
-              Mu Hu, Junyi Feng, <span class="pub-me">Jiashen Hua†</span>, Baisheng Lai, Jianqiang Huang, Xiaojin Gong, Xian-Sheng Hua<br />
-              IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022.<br />
-              <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a><a href="https://github.com/JUGGHM/OREPA_CVPR2022" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>code</a>
-            </span>
+            <h3 class="pub-title"><a href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener">Online Convolutional Re-Parameterization</a></h3>
+            <div class="pub-authors">Mu Hu, Junyi Feng, <span class="pub-me">Jiashen Hua†</span>, Baisheng Lai, Jianqiang Huang, Xiaojin Gong, Xian-Sheng Hua.</div>
+            <div class="pub-venue-line">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022.</div>
+            <div class="pub-links">
+              <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Hu_Online_Convolutional_Re-Parameterization_CVPR_2022_paper.html" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+              <a href="https://github.com/JUGGHM/OREPA_CVPR2022" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#code"></use></svg>Code</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
     <!-- 2021 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2021</div>
+    <section class="pubs-group" aria-labelledby="year-2021">
+      <h2 class="pubs-group-label" id="year-2021">2021</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/cvprw2021/cvprw2021_img.png" alt="CVPRW 2021 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
-          <!-- <div class="pub-thumb pub-thumb-placeholder" aria-hidden="true">CVPRW 2021</div> -->
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://omnomnom.vision.rwth-aachen.de/data/RobMOTS/workshop/challenge/1st/RobTrack-paper.pdf" target="_blank" rel="noopener" aria-label="RobTrack paper">
+            <img class="pub-thumb" src="assets/cvprw2021/cvprw2021_img.png" alt="CVPRW 2021 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">CVPRW 2021</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">RobTrack: A Robust Tracker Baseline towards Real-World Robustness in Multi-Object Tracking and Segmentation</span>
-            <span class="pub-details">
-              Dongxu Wei, <span class="pub-me">Jiashen Hua</span>, Hualiang Wang, Baisheng Lai, Kejie Huang, Chang Zhou, Jianqiang Huang, Xian-Sheng Hua.<br />
-              IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop (CVPRW), 2021.<br />
-              <a href="https://omnomnom.vision.rwth-aachen.de/data/RobMOTS/workshop/challenge/1st/RobTrack-paper.pdf" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://omnomnom.vision.rwth-aachen.de/data/RobMOTS/workshop/challenge/1st/RobTrack-paper.pdf" target="_blank" rel="noopener">RobTrack: A Robust Tracker Baseline towards Real-World Robustness in Multi-Object Tracking and Segmentation</a></h3>
+            <div class="pub-authors">Dongxu Wei, <span class="pub-me">Jiashen Hua</span>, Hualiang Wang, Baisheng Lai, Kejie Huang, Chang Zhou, Jianqiang Huang, Xian-Sheng Hua.</div>
+            <div class="pub-venue-line">IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshop (CVPRW), 2021.</div>
+            <div class="pub-links">
+              <a href="https://omnomnom.vision.rwth-aachen.de/data/RobMOTS/workshop/challenge/1st/RobTrack-paper.pdf" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
     <!-- 2020 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2020</div>
+    <section class="pubs-group" aria-labelledby="year-2020">
+      <h2 class="pubs-group-label" id="year-2020">2020</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/arxiv2020/arxiv2020_img.png" alt="Arxiv 2020 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://arxiv.org/abs/2012.04265" target="_blank" rel="noopener" aria-label="Learning to Generate Content-Aware Dynamic Detectors paper">
+            <img class="pub-thumb" src="assets/arxiv2020/arxiv2020_img.png" alt="arXiv 2020 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge thumb-badge-cloud">arXiv 2020</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">Learning to Generate Content-Aware Dynamic Detectors</span>
-            <span class="pub-details">
-              Junyi Feng, <span class="pub-me">Jiashen Hua</span>, Baisheng Lai, Jianqiang Huang, Xi Li, Xian-sheng Hua<br />
-              Preprint (Arxiv), 2020.<br />
-              <a href="https://arxiv.org/abs/2012.04265" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://arxiv.org/abs/2012.04265" target="_blank" rel="noopener">Learning to Generate Content-Aware Dynamic Detectors</a></h3>
+            <div class="pub-authors">Junyi Feng, <span class="pub-me">Jiashen Hua</span>, Baisheng Lai, Jianqiang Huang, Xi Li, Xian-Sheng Hua.</div>
+            <div class="pub-venue-line">Preprint (arXiv), 2020.</div>
+            <div class="pub-links">
+              <a href="https://arxiv.org/abs/2012.04265" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
     <!-- 2018 -->
-    <section class="pubs-group">
-      <div class="pubs-group-label">2018</div>
+    <section class="pubs-group" aria-labelledby="year-2018">
+      <h2 class="pubs-group-label" id="year-2018">2018</h2>
       <div class="pubs-group-items">
-        <div class="pub-item">
-          <img class="pub-thumb" src="assets/ijcai18/ijcai18_img.png" alt="IJCAI 2018 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+        <article class="pub-item">
+          <a class="pub-thumb-link" href="https://www.ijcai.org/Proceedings/2018/0316.pdf" target="_blank" rel="noopener" aria-label="A Normalized Convolutional Neural Network for Guided Sparse Depth Upsampling paper">
+            <img class="pub-thumb" src="assets/ijcai18/ijcai18_img.png" alt="IJCAI 2018 paper thumbnail" onerror="this.classList.add('pub-thumb-missing')" />
+            <span class="thumb-badge">IJCAI 2018</span>
+          </a>
           <div class="pub-meta">
-            <span class="pub-title">A Normalized Convolutional Neural Network for Guided Sparse Depth Upsampling</span>
-            <span class="pub-details">
-              <span class="pub-me">Jiashen Hua</span>, Xiaojin Gong<br />
-              International Joint Conference on Artificial Intelligence (IJCAI), 2018.<br />
-              <a href="https://www.ijcai.org/Proceedings/2018/0316.pdf" target="_blank" rel="noopener"><svg class="link-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 14V4.5L9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2zm-3-9.5V1l4 4h-3.5a.5.5 0 0 1-.5-.5z"/><path d="M4.603 14.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.697 19.697 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.188-.012.396-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.066.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.712 5.712 0 0 1-.911-.95 11.651 11.651 0 0 0-1.997.406 11.307 11.307 0 0 1-1.02 1.51c-.292.35-.609.656-.927.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.266.266 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.71 12.71 0 0 1 1.01-.193 11.744 11.744 0 0 1-.51-.858 20.801 20.801 0 0 1-.5 1.05zm2.446.45c.15.163.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053z"/></svg>paper</a>
-            </span>
+            <h3 class="pub-title"><a href="https://www.ijcai.org/Proceedings/2018/0316.pdf" target="_blank" rel="noopener">A Normalized Convolutional Neural Network for Guided Sparse Depth Upsampling</a></h3>
+            <div class="pub-authors"><span class="pub-me">Jiashen Hua</span>, Xiaojin Gong.</div>
+            <div class="pub-venue-line">International Joint Conference on Artificial Intelligence (IJCAI), 2018.</div>
+            <div class="pub-links">
+              <a href="https://www.ijcai.org/Proceedings/2018/0316.pdf" target="_blank" rel="noopener"><svg class="link-icon" aria-hidden="true" focusable="false"><use href="assets/ui-icons.svg#paper"></use></svg>Paper</a>
+            </div>
           </div>
-        </div>
+        </article>
       </div>
     </section>
 
     <!-- Footer -->
-    <div id="footer">
+    <footer id="footer">
       <div id="footer-text">
-        © 2026 Jiashen Hua. Content updated October 2026.
+        © 2026 Jiashen Hua · Updated December 2026
       </div>
-    </div>
+    </footer>
   </main>
 </body>
 </html>
