@@ -1,11 +1,11 @@
 {
-  "totalPageViews": 1917,
-  "totalVisitors": 251,
-  "lastUpdated": "2026-12-10",
+  "totalPageViews": 1948,
+  "totalVisitors": 256,
+  "lastUpdated": "2026-12-11",
   "geoData": [
     {
       "country": "China",
-      "visitors": 94
+      "visitors": 96
     },
     {
       "country": "United States",
@@ -13,7 +13,7 @@
     },
     {
       "country": "Singapore",
-      "visitors": 55
+      "visitors": 56
     },
     {
       "country": "Hong Kong",
@@ -24,16 +24,20 @@
       "visitors": 6
     },
     {
+      "country": "Japan",
+      "visitors": 5
+    },
+    {
       "country": "Germany",
       "visitors": 5
     },
     {
-      "country": "Japan",
-      "visitors": 4
-    },
-    {
       "country": "Vietnam",
       "visitors": 2
+    },
+    {
+      "country": "Australia",
+      "visitors": 1
     },
     {
       "country": "Moldova",
