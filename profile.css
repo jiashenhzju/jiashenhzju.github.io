@@ -535,6 +535,10 @@ summary:focus-visible {
   white-space: nowrap;
 }
 
+.pub-venue-oral {
+  color: var(--accent);
+}
+
 .pub-venue-preprint {
   color: var(--muted);
   font-weight: 500;
