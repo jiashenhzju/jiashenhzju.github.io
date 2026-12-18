@@ -1,7 +1,7 @@
 {
-  "totalPageViews": 2055,
-  "totalVisitors": 272,
-  "lastUpdated": "2026-12-17",
+  "totalPageViews": 2072,
+  "totalVisitors": 274,
+  "lastUpdated": "2026-12-18",
   "geoData": [
     {
       "country": "China",
@@ -37,6 +37,14 @@
     },
     {
       "country": "Australia",
+      "visitors": 1
+    },
+    {
+      "country": "Iraq",
+      "visitors": 1
+    },
+    {
+      "country": "Laos",
       "visitors": 1
     },
     {
