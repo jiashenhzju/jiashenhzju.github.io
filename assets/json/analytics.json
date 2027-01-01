@@ -1,11 +1,11 @@
 {
-  "totalPageViews": 2226,
-  "totalVisitors": 299,
-  "lastUpdated": "2026-12-31",
+  "totalPageViews": 2237,
+  "totalVisitors": 301,
+  "lastUpdated": "2027-01-01",
   "geoData": [
     {
       "country": "China",
-      "visitors": 123
+      "visitors": 124
     },
     {
       "country": "United States",
@@ -37,6 +37,10 @@
     },
     {
       "country": "Australia",
+      "visitors": 1
+    },
+    {
+      "country": "France",
       "visitors": 1
     },
     {
